@@ -32,7 +32,7 @@ struct SubmitOrder: Endpoint {
 ```
 
 Timing goes through a `NetworkClock` port, so retry logic is unit-tested with `TestClock` and no
-real waiting. See [[Testing and Mocking|Testing-and-Mocking]].
+real waiting. See [Testing and Mocking](Testing-and-Mocking).
 
 **Best practice:** do not blindly enable `retryNonIdempotent`; make each `POST` opt in only when it
 is genuinely safe to repeat.

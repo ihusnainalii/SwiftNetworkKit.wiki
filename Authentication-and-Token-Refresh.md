@@ -83,7 +83,7 @@ Guarantees:
   queue plus an expired token cannot wedge.
 
 Treat `NetworkError.sessionExpired` as your single "log the user out" signal. See
-[[Error Handling|Error-Handling]] and [[Best Practices and a Complete Example|Best-Practices-and-a-Complete-Example]].
+[Error Handling](Error-Handling) and [Best Practices and a Complete Example](Best-Practices-and-a-Complete-Example).
 
 ## OAuth 2.0
 

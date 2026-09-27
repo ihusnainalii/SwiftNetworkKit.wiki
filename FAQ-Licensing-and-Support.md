@@ -23,7 +23,7 @@ own view models over the `async` API, as the SwiftUI demo does.
 **Why is certificate pinning opt-in?**
 Pinning that is on by default causes outages when a certificate rotates unexpectedly. Making it a
 deliberate one-line choice, with multi-pin rotation support and a record-only discovery mode, is
-safer for most apps. See [[Security and Certificate Pinning|Security-and-Certificate-Pinning]].
+safer for most apps. See [Security and Certificate Pinning](Security-and-Certificate-Pinning).
 
 **Do I have to use the token refresh, cache, or offline queue?**
 No. Everything beyond a plain request is opt-in through `NetworkConfiguration` or per-endpoint

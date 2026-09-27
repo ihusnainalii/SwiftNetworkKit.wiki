@@ -35,5 +35,5 @@ config.cache = CacheConfiguration(
   of it.
 
 The cache short-circuits the network entirely for fresh `cacheFirst` / `cacheOnly` hits. See
-[[Platform Notes Thread Safety and Performance|Platform-Notes-Thread-Safety-and-Performance]] for more
+[Platform Notes Thread Safety and Performance](Platform-Notes-Thread-Safety-and-Performance) for more
 performance notes.

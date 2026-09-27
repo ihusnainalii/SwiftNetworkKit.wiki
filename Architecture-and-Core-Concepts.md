@@ -24,7 +24,7 @@ NetworkClient  (composition root, the only type you construct)
 
 Each collaborator is a protocol. `NetworkClient` builds the default concrete graph from your
 `NetworkConfiguration`; every seam accepts an override for testing. See
-[[Testing and Mocking|Testing-and-Mocking]] for how that pays off, and `Documentation/Concurrency.md`
+[Testing and Mocking](Testing-and-Mocking) for how that pays off, and `Documentation/Concurrency.md`
 in the repo for the full concurrency breakdown.
 
 ## Core concepts
@@ -56,4 +56,4 @@ in the repo for the full concurrency breakdown.
 - The whole test suite runs green under ThreadSanitizer in CI.
 
 More on this, plus performance notes and platform quirks, in
-[[Platform Notes Thread Safety and Performance|Platform-Notes-Thread-Safety-and-Performance]].
+[Platform Notes Thread Safety and Performance](Platform-Notes-Thread-Safety-and-Performance).

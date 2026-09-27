@@ -23,8 +23,8 @@ let user: User = try await client.request(GetProfile())
 
 That's the whole minimal setup. Everything else, token refresh, pinning, caching, retry, offline
 queueing, is opt-in through `NetworkConfiguration` or per-endpoint overrides. See
-[[Defining Endpoints|Defining-Endpoints]] for the full `Endpoint` shape, or jump straight to
-[[Authentication and Token Refresh|Authentication-and-Token-Refresh]] if you need auth right away.
+[Defining Endpoints](Defining-Endpoints) for the full `Endpoint` shape, or jump straight to
+[Authentication and Token Refresh](Authentication-and-Token-Refresh) if you need auth right away.
 
 ## Making requests
 
@@ -59,7 +59,7 @@ client.publisher(for: GetProfile())
     .store(in: &cancellables)
 ```
 
-See [[Combine and SwiftUI|Combine-and-SwiftUI]] for the rest of the reactive surface.
+See [Combine and SwiftUI](Combine-and-SwiftUI) for the rest of the reactive surface.
 
 ### With an explicit request ID (for cancellation)
 
@@ -70,4 +70,4 @@ async let profile = client.request(GetProfile(), id: id)
 await client.cancel(id)
 ```
 
-See [[Request Management|Request-Management]] for cancellation, deduplication, and concurrency limits.
+See [Request Management](Request-Management) for cancellation, deduplication, and concurrency limits.

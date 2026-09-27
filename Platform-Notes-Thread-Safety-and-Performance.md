@@ -18,9 +18,9 @@
   upload/download for progress delegation).
 - `maxConcurrentRequests` (default 6, matching the `URLSession` per-host limit) bounds in-flight
   work; extra requests queue by `Endpoint.priority`.
-- Deduplication removes redundant identical GETs. See [[Request Management|Request-Management]].
+- Deduplication removes redundant identical GETs. See [Request Management](Request-Management).
 - The cache short-circuits the network entirely for fresh `cacheFirst` / `cacheOnly` hits. See
-  [[Caching]].
+  [Caching](Caching).
 - Large multipart parts and downloads stream from and to disk rather than loading into memory.
 - Retry timing is computed, not busy-waited (`NetworkClock`), and the `Retry-After` date parser
   reuses one formatter instead of allocating one per request.

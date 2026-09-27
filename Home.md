@@ -4,11 +4,11 @@ A modern, composable, protocol-oriented networking framework for Apple platforms
 
 Zero external dependencies · Swift 6 strict concurrency · 13 isolated actors · Single-flight 401 token refresh · SPKI SSL pinning
 
-- **Version:** 1.1.0 (public API frozen; see [[Versioning-and-Roadmap]])
+- **Version:** 1.1.0 (public API frozen; see [Versioning-and-Roadmap](Versioning-and-Roadmap))
 - **Swift:** 6.0 (`swift-tools-version:6.0`, Swift 6 language mode)
 - **Platforms:** iOS 16+, macOS 13+, tvOS 16+, watchOS 9+, visionOS 1+
 - **Distribution:** Swift Package Manager
-- **License:** Source-available proprietary. Use it in your apps, including commercial ones; do not redistribute, publicly fork, or rebrand it. See [[FAQ-Licensing-and-Support]].
+- **License:** Source-available proprietary. Use it in your apps, including commercial ones; do not redistribute, publicly fork, or rebrand it. See [FAQ-Licensing-and-Support](FAQ-Licensing-and-Support).
 - **Repository:** https://github.com/ihusnainalii/SwiftNetworkKit
 - **Docs site:** https://swiftnetworkkit.vercel.app/
 
@@ -46,32 +46,32 @@ needs pinning, OAuth, offline queueing, or automatic refresh without pulling in 
 
 ## Get started
 
-- [[Installation]]
-- [[Quick Start|Quick-Start]]
-- [[Architecture and Core Concepts|Architecture-and-Core-Concepts]]
+- [Installation](Installation)
+- [Quick Start](Quick-Start)
+- [Architecture and Core Concepts](Architecture-and-Core-Concepts)
 
 ## Guides
 
 | Topic | Page |
 |---|---|
-| Defining endpoints, request/response shape | [[Defining Endpoints|Defining-Endpoints]] |
-| Auth strategies, token storage, automatic refresh, OAuth 2.0 | [[Authentication and Token Refresh|Authentication-and-Token-Refresh]] |
-| Certificate and public-key pinning, security posture | [[Security and Certificate Pinning|Security-and-Certificate-Pinning]] |
-| Retry, backoff, jitter, `Retry-After` | [[Retry Policy|Retry-Policy]] |
-| Request/response interceptors | [[Interceptors]] |
-| Cancellation, deduplication, reachability, concurrency | [[Request Management|Request-Management]] |
-| HTTP response caching | [[Caching]] |
-| Persisted offline replay queue | [[Offline Request Queue|Offline-Request-Queue]] |
-| Multipart upload, file download, progress | [[Uploads Downloads and Progress|Uploads-Downloads-and-Progress]] |
-| Pagination and parallel batch requests | [[Pagination and Batch|Pagination-and-Batch]] |
-| Combine publishers and SwiftUI helpers | [[Combine and SwiftUI|Combine-and-SwiftUI]] |
-| The `NetworkError` model | [[Error Handling|Error-Handling]] |
-| Environments, logging, metrics, tracing | [[Observability|Observability]] |
-| Mock transport and other test doubles | [[Testing and Mocking|Testing-and-Mocking]] |
-| Recommended patterns + a full login-to-API example | [[Best Practices and a Complete Example|Best-Practices-and-a-Complete-Example]] |
-| Known platform quirks, thread safety, performance notes | [[Platform Notes Thread Safety and Performance|Platform-Notes-Thread-Safety-and-Performance]] |
-| Common questions, licensing, where to get support | [[FAQ Licensing and Support|FAQ-Licensing-and-Support]] |
-| Semantic versioning and the roadmap | [[Versioning and Roadmap|Versioning-and-Roadmap]] |
+| Defining endpoints, request/response shape | [Defining Endpoints](Defining-Endpoints) |
+| Auth strategies, token storage, automatic refresh, OAuth 2.0 | [Authentication and Token Refresh](Authentication-and-Token-Refresh) |
+| Certificate and public-key pinning, security posture | [Security and Certificate Pinning](Security-and-Certificate-Pinning) |
+| Retry, backoff, jitter, `Retry-After` | [Retry Policy](Retry-Policy) |
+| Request/response interceptors | [Interceptors](Interceptors) |
+| Cancellation, deduplication, reachability, concurrency | [Request Management](Request-Management) |
+| HTTP response caching | [Caching](Caching) |
+| Persisted offline replay queue | [Offline Request Queue](Offline-Request-Queue) |
+| Multipart upload, file download, progress | [Uploads Downloads and Progress](Uploads-Downloads-and-Progress) |
+| Pagination and parallel batch requests | [Pagination and Batch](Pagination-and-Batch) |
+| Combine publishers and SwiftUI helpers | [Combine and SwiftUI](Combine-and-SwiftUI) |
+| The `NetworkError` model | [Error Handling](Error-Handling) |
+| Environments, logging, metrics, tracing | [Observability](Observability) |
+| Mock transport and other test doubles | [Testing and Mocking](Testing-and-Mocking) |
+| Recommended patterns + a full login-to-API example | [Best Practices and a Complete Example](Best-Practices-and-a-Complete-Example) |
+| Known platform quirks, thread safety, performance notes | [Platform Notes Thread Safety and Performance](Platform-Notes-Thread-Safety-and-Performance) |
+| Common questions, licensing, where to get support | [FAQ Licensing and Support](FAQ-Licensing-and-Support) |
+| Semantic versioning and the roadmap | [Versioning and Roadmap](Versioning-and-Roadmap) |
 
 ## Demos
 

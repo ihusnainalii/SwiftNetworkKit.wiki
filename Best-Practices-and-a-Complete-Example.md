@@ -14,7 +14,7 @@
 - Keep sensitive fields out of logs by adding them to `redactedBodyKeys` and `redactedQueryItems`.
 - Hop progress and completion callbacks to `@MainActor` before touching UI state.
 - Treat `NetworkError.sessionExpired` as your single "log the user out" signal.
-- Call `await client.clearCache()` when the signed-in user changes. See [[Caching]].
+- Call `await client.clearCache()` when the signed-in user changes. See [Caching](Caching).
 
 ## Complete example
 

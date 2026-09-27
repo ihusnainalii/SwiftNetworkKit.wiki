@@ -38,7 +38,7 @@ let fileURL = try await client.download(GetExport(), to: destination) { event in
   before the next run).
 - Cancellation via `Task` cancellation or request ID, same as any request.
 - Background `URLSession` transfers need app-side wiring and are not handled automatically. See
-  [[Platform Notes Thread Safety and Performance|Platform-Notes-Thread-Safety-and-Performance]].
+  [Platform Notes Thread Safety and Performance](Platform-Notes-Thread-Safety-and-Performance).
 - If a response interceptor fails the transfer, or the finished file cannot be moved out of
   `URLSession`'s temporary location, the caller never gets a URL to a file that doesn't exist.
 
@@ -63,6 +63,6 @@ try await client.download(GetExport(), to: dest) { event in
 ```
 
 For Combine, `uploadPublisher` / `downloadPublisher` emit `.progress(ProgressEvent)` values then a
-final `.finished(...)`. See [[Combine and SwiftUI|Combine-and-SwiftUI]].
+final `.finished(...)`. See [Combine and SwiftUI](Combine-and-SwiftUI).
 
 **Best practice:** hop progress and completion callbacks to `@MainActor` before touching UI state.

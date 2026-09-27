@@ -39,4 +39,4 @@ File → Add Package Dependencies, enter `https://github.com/ihusnainalii/SwiftN
 pick "Up to Next Major Version" from `1.1.0`.
 
 From 1.0.0 the public API follows semantic versioning: a breaking change means a major bump. See
-[[Versioning and Roadmap|Versioning-and-Roadmap]].
+[Versioning and Roadmap](Versioning-and-Roadmap).

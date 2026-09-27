@@ -19,7 +19,7 @@ await client.cancelAll()
 ```
 
 A cancelled request throws `NetworkError.cancelled`. `cancelAll()` also stops a background
-stale-while-revalidate refresh started by [[Caching]], and a request cancelled while waiting for a
+stale-while-revalidate refresh started by [Caching](Caching), and a request cancelled while waiting for a
 concurrency-queue slot leaves the queue immediately, without taking a slot or running.
 
 ## Request deduplication
@@ -74,5 +74,5 @@ the order the system reported them. In tests, inject `MockNetworkMonitor` and ca
 ## Concurrency limit
 
 `maxConcurrentRequests` (default 6, matching the `URLSession` per-host limit) bounds in-flight work;
-extra requests queue by `Endpoint.priority`. See [[Platform Notes Thread Safety and Performance|Platform-Notes-Thread-Safety-and-Performance]]
+extra requests queue by `Endpoint.priority`. See [Platform Notes Thread Safety and Performance](Platform-Notes-Thread-Safety-and-Performance)
 for the performance notes.

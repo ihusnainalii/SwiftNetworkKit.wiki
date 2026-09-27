@@ -139,7 +139,7 @@ Status handling is centralized: `2xx` succeeds; `401` → `.unauthorized`, `403`
 `404` → `.notFound`, `422` → `.validation`, `429` → `.rateLimited(retryAfter:)`,
 `5xx` → `.server`, anything else unexpected → `.unacceptableStatusCode(code, context)`. Every
 error case carries a `ResponseContext` (status, headers, body, decoded server message) where one
-exists. See [[Error Handling|Error-Handling]].
+exists. See [Error Handling](Error-Handling).
 
 Custom decoding for a non-JSON API:
 
