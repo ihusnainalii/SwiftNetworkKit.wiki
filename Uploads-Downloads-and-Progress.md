@@ -66,8 +66,3 @@ For Combine, `uploadPublisher` / `downloadPublisher` emit `.progress(ProgressEve
 final `.finished(...)`. See [[Combine and SwiftUI|Combine-and-SwiftUI]].
 
 **Best practice:** hop progress and completion callbacks to `@MainActor` before touching UI state.
-
-## Next
-
-- [[Pagination and Batch|Pagination-and-Batch]]
-- [[Combine and SwiftUI|Combine-and-SwiftUI]]

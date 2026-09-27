@@ -40,8 +40,3 @@ A queued request is never dropped silently:
 - A queued request that can no longer be rebuilt emits `.failed` before it is dropped.
 - `FileOfflineStore` logs write failures, moves a file that is not valid JSON aside to
   `<file>.corrupt`, and leaves a file it cannot read untouched. Pass `logger:` to route those lines.
-
-## Next
-
-- [[Uploads Downloads and Progress|Uploads-Downloads-and-Progress]]
-- [[Testing and Mocking|Testing-and-Mocking]]

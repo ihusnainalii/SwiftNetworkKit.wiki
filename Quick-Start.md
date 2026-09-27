@@ -71,9 +71,3 @@ await client.cancel(id)
 ```
 
 See [[Request Management|Request-Management]] for cancellation, deduplication, and concurrency limits.
-
-## Where to go next
-
-- [[Architecture and Core Concepts|Architecture-and-Core-Concepts]]: how the pieces fit together
-- [[Defining Endpoints|Defining-Endpoints]]: the full `Endpoint` protocol and request configuration
-- [[Testing and Mocking|Testing-and-Mocking]]: never touch the network in a unit test

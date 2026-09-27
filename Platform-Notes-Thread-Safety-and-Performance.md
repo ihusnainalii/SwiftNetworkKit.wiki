@@ -41,8 +41,3 @@ Apple-platform behaviors that shape the design or that you should be aware of:
 
 If you hit a platform bug not listed here, please file an issue with the OS version and a minimal
 reproduction.
-
-## Next
-
-- [[Testing and Mocking|Testing-and-Mocking]]
-- [[FAQ Licensing and Support|FAQ-Licensing-and-Support]]

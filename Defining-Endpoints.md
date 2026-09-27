@@ -152,9 +152,3 @@ struct GetProtobufThing: Endpoint {
     }
 }
 ```
-
-## Next
-
-- [[Authentication and Token Refresh|Authentication-and-Token-Refresh]]
-- [[Retry Policy|Retry-Policy]]
-- [[Caching]]

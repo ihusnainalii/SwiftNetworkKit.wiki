@@ -61,8 +61,3 @@ Inject the `NetworkClient` (or a protocol you define over it) into your reposito
 transport in tests. The SwiftUI demo (`Examples/SwiftUIDemo/`) shows an `AppContainer` wiring
 pattern, plus a Diagnostics screen with two narrated mock-transport walkthroughs: 401 → refresh →
 retry, and an account-switch that demonstrates cache isolation and `clearCache()`.
-
-## Next
-
-- [[Best Practices and a Complete Example|Best-Practices-and-a-Complete-Example]]
-- [[Platform Notes Thread Safety and Performance|Platform-Notes-Thread-Safety-and-Performance]]

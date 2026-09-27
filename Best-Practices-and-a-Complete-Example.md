@@ -107,8 +107,3 @@ final class AccountService {
     }
 }
 ```
-
-## Next
-
-- [[Platform Notes Thread Safety and Performance|Platform-Notes-Thread-Safety-and-Performance]]
-- [[FAQ Licensing and Support|FAQ-Licensing-and-Support]]

@@ -52,8 +52,3 @@ while reloading. A load that is superseded or cancelled (for example the `.task`
 tearing down) never surfaces as `.failed`; the previous phase is left in place, and a cancelled
 first page of `Paged` never ends pagination either. There is no `ObservableObject` fallback for
 iOS 16; an iOS-16 app models this with its own `@Observable` view models (see the SwiftUI demo).
-
-## Next
-
-- [[Error Handling|Error-Handling]]
-- [[Testing and Mocking|Testing-and-Mocking]]

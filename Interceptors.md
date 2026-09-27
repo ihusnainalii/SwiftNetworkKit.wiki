@@ -36,8 +36,3 @@ config.responseInterceptors = [TwoFactorInterceptor()]
 
 Response interceptors also run for `upload` and `download` transfers. A `.retry` outcome is ignored
 there, because a transfer is never re-sent, but `.fail` and a substituted body still take effect.
-
-## Next
-
-- [[Request Management|Request-Management]]
-- [[Error Handling|Error-Handling]]

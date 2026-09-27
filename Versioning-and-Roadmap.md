@@ -47,7 +47,3 @@ report a vulnerability. A standing review lives in `Documentation/SecurityAudit.
 ## Author
 
 **Husnain Ali** ([GitHub @ihusnainalii](https://github.com/ihusnainalii))
-
-## Next
-
-Back to [[Home]] · [[FAQ Licensing and Support|FAQ-Licensing-and-Support]]

@@ -73,8 +73,3 @@ redistribution, OEM, or white-label permission, contact the Owner. This is not l
 | Request a feature | Start a Discussion first; if there is agreement, open an issue with the feature template |
 | Report a security vulnerability | Do **not** open a public issue. Follow `SECURITY.md` (private advisory or email) |
 | Contribute code | Read `CONTRIBUTING.md` first; discuss non-trivial changes in Discussions before opening a pull request |
-
-## Next
-
-- [[Versioning and Roadmap|Versioning-and-Roadmap]]
-- Back to [[Home]]

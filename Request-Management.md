@@ -76,8 +76,3 @@ the order the system reported them. In tests, inject `MockNetworkMonitor` and ca
 `maxConcurrentRequests` (default 6, matching the `URLSession` per-host limit) bounds in-flight work;
 extra requests queue by `Endpoint.priority`. See [[Platform Notes Thread Safety and Performance|Platform-Notes-Thread-Safety-and-Performance]]
 for the performance notes.
-
-## Next
-
-- [[Caching]]
-- [[Offline Request Queue|Offline-Request-Queue]]

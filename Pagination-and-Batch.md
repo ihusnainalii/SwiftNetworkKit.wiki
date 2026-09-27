@@ -29,8 +29,3 @@ whole list; raise the cap with `collectAll(_:max:maxPages:)`.
 let (profile, feed) = try await client.zip(GetProfile(), GetFeed())
 let items = await client.batch(ids.map { GetItem(id: $0) })   // [Result<Item, NetworkError>]
 ```
-
-## Next
-
-- [[Combine and SwiftUI|Combine-and-SwiftUI]]
-- [[Error Handling|Error-Handling]]

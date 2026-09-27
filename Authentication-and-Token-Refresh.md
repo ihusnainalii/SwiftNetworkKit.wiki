@@ -118,8 +118,3 @@ let client = NetworkClient(configuration: config, refresh: flow.tokenManagerRefr
 - OAuth is entirely optional; nothing else in the package depends on it.
 - `AuthorizationCodeFlow` accepts an optional `logger:` so a malformed token response's decoding
   cause is logged even though `OAuthError.malformedTokenResponse` can't carry it.
-
-## Next
-
-- [[Security and Certificate Pinning|Security-and-Certificate-Pinning]]
-- [[Error Handling|Error-Handling]]

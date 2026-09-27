@@ -59,8 +59,3 @@ loosely typed.
 > as untrusted when logging or reporting; use `code` and `statusCode` where a description could leak
 > something sensitive. Credentials an OAuth token endpoint echoes back into an error body are masked,
 > but that's the one place this is handled automatically.
-
-## Next
-
-- [[Observability]]: how metrics events are sanitized before they leave the app
-- [[Best Practices and a Complete Example|Best-Practices-and-a-Complete-Example]]

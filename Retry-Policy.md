@@ -36,8 +36,3 @@ real waiting. See [[Testing and Mocking|Testing-and-Mocking]].
 
 **Best practice:** do not blindly enable `retryNonIdempotent`; make each `POST` opt in only when it
 is genuinely safe to repeat.
-
-## Next
-
-- [[Interceptors]]
-- [[Offline Request Queue|Offline-Request-Queue]]

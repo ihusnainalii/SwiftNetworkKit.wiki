@@ -57,8 +57,3 @@ in the repo for the full concurrency breakdown.
 
 More on this, plus performance notes and platform quirks, in
 [[Platform Notes Thread Safety and Performance|Platform-Notes-Thread-Safety-and-Performance]].
-
-## Next
-
-- [[Defining Endpoints|Defining-Endpoints]]: the `Endpoint` protocol, path/query/body, and per-request configuration
-- [[Authentication and Token Refresh|Authentication-and-Token-Refresh]]

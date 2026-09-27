@@ -88,8 +88,3 @@ try await client.withCorrelation("checkout-\(orderID)") {
     _ = try await client.request(ChargeCard(orderID))
 }
 ```
-
-## Next
-
-- [[Testing and Mocking|Testing-and-Mocking]]
-- [[Platform Notes Thread Safety and Performance|Platform-Notes-Thread-Safety-and-Performance]]

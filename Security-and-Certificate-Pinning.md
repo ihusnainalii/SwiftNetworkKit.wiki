@@ -55,8 +55,3 @@ config.sslPinning = .disabled          // normal system TLS, no delegate install
 
 **Best practice:** pin the public key, not the certificate, and always deploy two pins so a rotation
 is not an outage.
-
-## Next
-
-- [[Retry Policy|Retry-Policy]]
-- [[Observability]]: redaction of query items and headers in your own logging
